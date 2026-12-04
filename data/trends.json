@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T04:26:40+07:00",
+ "generated_at": "2026-12-04T17:59:13+07:00",
  "snapshot_date": "2026-12-04",
  "method": {
   "source": "GitHub Search API + /repos (public, no token)",
@@ -20,10 +20,10 @@
      "url": "https://github.com/morluto/rea",
      "blurb": "Reverse engineer anything with agents, from app behavior down to native binaries.",
      "lang": "TypeScript",
-     "stars": 488435,
-     "delta_7d": null,
+     "stars": 489020,
+     "delta_7d": 7158,
      "license": "MIT",
-     "pushed_at": "2026-12-03T21:24:51Z",
+     "pushed_at": "2026-12-04T10:57:49Z",
      "topics": [
       "agent-skills",
       "ai",
@@ -49,9 +49,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 72,
+     "score": 84,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 21,
       "fit": 12.5,
       "docs": 10
@@ -64,8 +64,8 @@
      "url": "https://github.com/DietrichGebert/ponytail",
      "blurb": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
      "lang": "JavaScript",
-     "stars": 204253,
-     "delta_7d": null,
+     "stars": 204546,
+     "delta_7d": 4059,
      "license": "MIT",
      "pushed_at": "2026-11-22T02:31:58Z",
      "topics": [
@@ -83,9 +83,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 71,
+     "score": 82,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 20,
       "fit": 12.5,
       "docs": 10
@@ -98,8 +98,8 @@
      "url": "https://github.com/anthropics/skills",
      "blurb": "Public repository for Agent Skills",
      "lang": "Python",
-     "stars": 204010,
-     "delta_7d": null,
+     "stars": 204215,
+     "delta_7d": 2440,
      "license": null,
      "pushed_at": "2026-12-03T05:36:07Z",
      "topics": [
@@ -108,9 +108,9 @@
      "fit": 9.0,
      "fit_curated": true,
      "fit_note": "Chuẩn Agent Skills; cài tap vào Hermes, lọc skill cụ thể trước khi cài.",
-     "score": 81,
+     "score": 88,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 21,
       "fit": 22.5,
       "docs": 5
@@ -123,10 +123,10 @@
      "url": "https://github.com/garrytan/gstack",
      "blurb": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
      "lang": "TypeScript",
-     "stars": 143375,
+     "stars": 142467,
      "delta_7d": null,
      "license": "MIT",
-     "pushed_at": "2026-12-03T21:11:06Z",
+     "pushed_at": "2026-12-04T10:41:49Z",
      "topics": [
       "agent-skills",
       "ai-agents",
@@ -152,10 +152,10 @@
      "url": "https://github.com/Leonxlnx/taste-skill",
      "blurb": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
      "lang": "JavaScript",
-     "stars": 125157,
-     "delta_7d": null,
+     "stars": 125404,
+     "delta_7d": 2780,
      "license": "MIT",
-     "pushed_at": "2026-11-26T23:58:12Z",
+     "pushed_at": "2026-12-04T09:53:28Z",
      "topics": [
       "agent-skills",
       "ai-agents",
@@ -172,9 +172,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 79,
+     "score": 88,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 25,
       "fit": 12.5,
       "docs": 10
@@ -187,8 +187,8 @@
      "url": "https://github.com/addyosmani/agent-skills",
      "blurb": "Production-grade engineering skills for AI coding agents.",
      "lang": "JavaScript",
-     "stars": 122413,
-     "delta_7d": null,
+     "stars": 122537,
+     "delta_7d": 1604,
      "license": "MIT",
      "pushed_at": "2026-12-03T05:46:19Z",
      "topics": [
@@ -202,9 +202,9 @@
      "fit": 8.5,
      "fit_curated": true,
      "fit_note": "Pattern kỹ thuật production; dùng ngay cho code-review/planning loop.",
-     "score": 90,
+     "score": 94,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 25,
       "fit": 21.2,
       "docs": 8
@@ -217,10 +217,10 @@
      "url": "https://github.com/pbakaus/impeccable",
      "blurb": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
      "lang": "Rust",
-     "stars": 121493,
-     "delta_7d": null,
+     "stars": 121810,
+     "delta_7d": 3369,
      "license": "Apache-2.0",
-     "pushed_at": "2026-12-03T21:25:21Z",
+     "pushed_at": "2026-12-04T09:52:01Z",
      "topics": [
       "agent-skills",
       "ai",
@@ -231,9 +231,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 79,
+     "score": 88,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 25,
       "fit": 12.5,
       "docs": 10
@@ -246,10 +246,10 @@
      "url": "https://github.com/paperclipai/paperclip",
      "blurb": "The open-source app everyone uses to manage agents at work",
      "lang": "TypeScript",
-     "stars": 119212,
-     "delta_7d": null,
+     "stars": 119349,
+     "delta_7d": 1581,
      "license": "MIT",
-     "pushed_at": "2026-12-03T21:22:17Z",
+     "pushed_at": "2026-12-04T10:22:38Z",
      "topics": [
       "acpx",
       "agent-orchestration",
@@ -275,9 +275,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 69,
+     "score": 82,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 21,
       "fit": 12.5,
       "docs": 8
@@ -290,10 +290,10 @@
      "url": "https://github.com/nexu-io/open-design",
      "blurb": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and ",
      "lang": "TypeScript",
-     "stars": 110876,
-     "delta_7d": null,
+     "stars": 110979,
+     "delta_7d": 971,
      "license": "Apache-2.0",
-     "pushed_at": "2026-12-03T18:06:19Z",
+     "pushed_at": "2026-12-04T05:51:52Z",
      "topics": [
       "agent-skills",
       "ai-design",
@@ -319,9 +319,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 72,
+     "score": 84,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 21,
       "fit": 12.5,
       "docs": 10
@@ -334,8 +334,8 @@
      "url": "https://github.com/tt-a1i/archify",
      "blurb": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An A",
      "lang": "JavaScript",
-     "stars": 102919,
-     "delta_7d": null,
+     "stars": 103189,
+     "delta_7d": 1913,
      "license": "Apache-2.0",
      "pushed_at": "2026-12-01T15:08:30Z",
      "topics": [
@@ -363,9 +363,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 76,
+     "score": 86,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 23,
       "fit": 12.5,
       "docs": 10
@@ -387,8 +387,8 @@
      "url": "https://github.com/affaan-m/ECC",
      "blurb": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor ",
      "lang": "JavaScript",
-     "stars": 315853,
-     "delta_7d": null,
+     "stars": 316214,
+     "delta_7d": 3917,
      "license": "MIT",
      "pushed_at": "2026-12-01T22:33:12Z",
      "topics": [
@@ -404,9 +404,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 76,
+     "score": 86,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 23,
       "fit": 12.5,
       "docs": 10
@@ -419,8 +419,8 @@
      "url": "https://github.com/deepseek-ai/deepseek-harness",
      "blurb": "DeepSeek Harness: Everything is a Plugin.",
      "lang": "TypeScript",
-     "stars": 290585,
-     "delta_7d": null,
+     "stars": 290824,
+     "delta_7d": 2477,
      "license": "MIT",
      "pushed_at": "2026-11-28T12:36:09Z",
      "topics": [
@@ -432,9 +432,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 76,
+     "score": 86,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 25,
       "fit": 12.5,
       "docs": 8
@@ -447,10 +447,10 @@
      "url": "https://github.com/NousResearch/hermes-agent",
      "blurb": "The agent that grows with you",
      "lang": "Python",
-     "stars": 268062,
-     "delta_7d": null,
+     "stars": 268210,
+     "delta_7d": 1442,
      "license": "MIT",
-     "pushed_at": "2026-12-03T21:26:13Z",
+     "pushed_at": "2026-12-04T10:58:39Z",
      "topics": [
       "ai",
       "ai-agent",
@@ -469,9 +469,9 @@
      "fit": 10.0,
      "fit_curated": true,
      "fit_note": "Chính runtime Hermes ta đang chạy; theo dõi release và tương thích gateway.",
-     "score": 90,
+     "score": 94,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 21,
       "fit": 25.0,
       "docs": 8
@@ -484,10 +484,10 @@
      "url": "https://github.com/firecrawl/firecrawl",
      "blurb": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
      "lang": "TypeScript",
-     "stars": 216171,
-     "delta_7d": null,
+     "stars": 216623,
+     "delta_7d": 4415,
      "license": "AGPL-3.0",
-     "pushed_at": "2026-12-03T20:34:25Z",
+     "pushed_at": "2026-12-04T08:34:47Z",
      "topics": [
       "ai",
       "ai-agents",
@@ -512,9 +512,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 76,
+     "score": 86,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 23,
       "fit": 12.5,
       "docs": 10
@@ -527,10 +527,10 @@
      "url": "https://github.com/Significant-Gravitas/AutoGPT",
      "blurb": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and mode",
      "lang": "Python",
-     "stars": 188270,
+     "stars": 188274,
      "delta_7d": null,
      "license": "NOASSERTION",
-     "pushed_at": "2026-12-03T21:23:35Z",
+     "pushed_at": "2026-12-04T10:52:59Z",
      "topics": [
       "agentic-ai",
       "agents",
@@ -568,10 +568,10 @@
      "url": "https://github.com/Graphify-Labs/graphify",
      "blurb": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini",
      "lang": "Python",
-     "stars": 156668,
-     "delta_7d": null,
+     "stars": 156875,
+     "delta_7d": 2361,
      "license": "Apache-2.0",
-     "pushed_at": "2026-12-02T12:21:13Z",
+     "pushed_at": "2026-12-03T21:34:32Z",
      "topics": [
       "ai-agents",
       "antigravity",
@@ -597,9 +597,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 72,
+     "score": 84,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 21,
       "fit": 12.5,
       "docs": 10
@@ -612,10 +612,10 @@
      "url": "https://github.com/stablyai/orca",
      "blurb": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
      "lang": "TypeScript",
-     "stars": 154073,
-     "delta_7d": null,
+     "stars": 155478,
+     "delta_7d": 11399,
      "license": "MIT",
-     "pushed_at": "2026-12-03T21:26:14Z",
+     "pushed_at": "2026-12-04T10:58:34Z",
      "topics": [
       "agent-ide",
       "ai-agents",
@@ -641,9 +641,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 72,
+     "score": 84,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 21,
       "fit": 12.5,
       "docs": 10
@@ -656,10 +656,10 @@
      "url": "https://github.com/langchain-ai/langchain",
      "blurb": "The agent engineering platform.",
      "lang": "Python",
-     "stars": 150355,
-     "delta_7d": null,
+     "stars": 150381,
+     "delta_7d": 267,
      "license": "MIT",
-     "pushed_at": "2026-12-03T21:20:17Z",
+     "pushed_at": "2026-12-04T08:32:53Z",
      "topics": [
       "agents",
       "ai",
@@ -685,9 +685,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 72,
+     "score": 80,
      "score_parts": {
-      "momentum": null,
+      "momentum": 36,
       "activity": 23,
       "fit": 12.5,
       "docs": 8
@@ -709,8 +709,8 @@
      "url": "https://github.com/mem0ai/mem0",
      "blurb": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
      "lang": "Python",
-     "stars": 70013,
-     "delta_7d": null,
+     "stars": 70045,
+     "delta_7d": 451,
      "license": "Apache-2.0",
      "pushed_at": "2026-11-27T15:43:44Z",
      "topics": [
@@ -732,9 +732,9 @@
      "fit": 6.5,
      "fit_curated": true,
      "fit_note": "Memory đa phiên; cần kế hoạch tích hợp cho stock-longterm-lab.",
-     "score": 79,
+     "score": 87,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 21,
       "fit": 16.2,
       "docs": 10
@@ -747,10 +747,10 @@
      "url": "https://github.com/deepset-ai/haystack",
      "blurb": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with exp",
      "lang": "Python",
-     "stars": 27164,
-     "delta_7d": null,
+     "stars": 27170,
+     "delta_7d": 42,
      "license": "Apache-2.0",
-     "pushed_at": "2026-12-03T15:13:48Z",
+     "pushed_at": "2026-12-04T09:33:38Z",
      "topics": [
       "agent-framework",
       "agentic-ai",
@@ -776,9 +776,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 79,
+     "score": 54,
      "score_parts": {
-      "momentum": null,
+      "momentum": 6,
       "activity": 25,
       "fit": 12.5,
       "docs": 10
@@ -791,8 +791,8 @@
      "url": "https://github.com/memvid/memvid",
      "blurb": "Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory.",
      "lang": "Rust",
-     "stars": 17449,
-     "delta_7d": null,
+     "stars": 17451,
+     "delta_7d": 11,
      "license": "Apache-2.0",
      "pushed_at": "2026-07-14T14:39:07Z",
      "topics": [
@@ -820,9 +820,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 64,
+     "score": 40,
      "score_parts": {
-      "momentum": null,
+      "momentum": 1,
       "activity": 16,
       "fit": 12.5,
       "docs": 10
@@ -835,10 +835,10 @@
      "url": "https://github.com/aoci-spec/aoci-code",
      "blurb": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in G",
      "lang": "Go",
-     "stars": 3191,
-     "delta_7d": null,
+     "stars": 3206,
+     "delta_7d": 99,
      "license": "NOASSERTION",
-     "pushed_at": "2026-12-03T20:29:26Z",
+     "pushed_at": "2026-12-04T05:55:59Z",
      "topics": [
       "agent-memory",
       "agents-md",
@@ -864,9 +864,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 68,
+     "score": 54,
      "score_parts": {
-      "momentum": null,
+      "momentum": 13,
       "activity": 21,
       "fit": 12.5,
       "docs": 7
@@ -879,8 +879,8 @@
      "url": "https://github.com/kayba-ai/agentic-context-engine",
      "blurb": "🧠 Make your agents learn from experience. Now available as a hosted solution at kayba.ai",
      "lang": "Python",
-     "stars": 2619,
-     "delta_7d": null,
+     "stars": 2618,
+     "delta_7d": 4,
      "license": "Apache-2.0",
      "pushed_at": "2026-09-24T08:13:44Z",
      "topics": [
@@ -899,9 +899,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 66,
+     "score": 40,
      "score_parts": {
-      "momentum": null,
+      "momentum": 1,
       "activity": 17,
       "fit": 12.5,
       "docs": 10
@@ -914,10 +914,10 @@
      "url": "https://github.com/MemTensor/memmy-agent",
      "blurb": "🍙  A personal AI agent & local memory hub for all AI agents, gives every AI one shared, fully controlled memory and persistent context — all AI remember the sam",
      "lang": "TypeScript",
-     "stars": 2379,
-     "delta_7d": null,
+     "stars": 2380,
+     "delta_7d": 13,
      "license": "MIT",
-     "pushed_at": "2026-12-03T12:16:34Z",
+     "pushed_at": "2026-12-04T07:30:15Z",
      "topics": [
       "agent",
       "agentic-ai",
@@ -943,9 +943,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 72,
+     "score": 46,
      "score_parts": {
-      "momentum": null,
+      "momentum": 2,
       "activity": 21,
       "fit": 12.5,
       "docs": 10
@@ -959,7 +959,7 @@
      "blurb": "ktx is an executable context layer for data and analytics agents 🐙 Allow Claude Code, Codex, or other AI agents to query analytical databases accurately and wit",
      "lang": "TypeScript",
      "stars": 1648,
-     "delta_7d": null,
+     "delta_7d": 7,
      "license": "Apache-2.0",
      "pushed_at": "2026-12-01T16:03:06Z",
      "topics": [
@@ -987,9 +987,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 72,
+     "score": 44,
      "score_parts": {
-      "momentum": null,
+      "momentum": 1,
       "activity": 21,
       "fit": 12.5,
       "docs": 10
@@ -1003,7 +1003,7 @@
      "blurb": "A 7-layer memory operating system for Hermes Agent — persistent memory with Qdrant, structured facts, fabric recall, auto-curated wiki, and surgical context inj",
      "lang": "Python",
      "stars": 1398,
-     "delta_7d": null,
+     "delta_7d": 0,
      "license": "MIT",
      "pushed_at": "2026-09-20T20:16:06Z",
      "topics": [
@@ -1023,9 +1023,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 62,
+     "score": 38,
      "score_parts": {
-      "momentum": null,
+      "momentum": 0,
       "activity": 15,
       "fit": 12.5,
       "docs": 10
@@ -1038,8 +1038,8 @@
      "url": "https://github.com/withkynam/vibecode-pro-max-kit",
      "blurb": "Your AI forgets. This remembers. Spec-driven coding harness for vibecoders, product owners, CEOs and real builders — self-improving context memory, 15 agents, 3",
      "lang": "JavaScript",
-     "stars": 1177,
-     "delta_7d": null,
+     "stars": 1178,
+     "delta_7d": 4,
      "license": "MIT",
      "pushed_at": "2026-06-21T08:31:44Z",
      "topics": [
@@ -1067,9 +1067,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 57,
+     "score": 36,
      "score_parts": {
-      "momentum": null,
+      "momentum": 1,
       "activity": 12,
       "fit": 12.5,
       "docs": 10
@@ -1083,7 +1083,7 @@
      "blurb": "Open-source TypeScript terminal coding agent for DeepSeek-V4 — builds on DeepSeek's strong price-performance and ultra-cheap cache pricing, engineering byte-sta",
      "lang": "TypeScript",
      "stars": 788,
-     "delta_7d": null,
+     "delta_7d": 0,
      "license": "MIT",
      "pushed_at": "2026-12-03T06:25:20Z",
      "topics": [
@@ -1098,9 +1098,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 69,
+     "score": 42,
      "score_parts": {
-      "momentum": null,
+      "momentum": 0,
       "activity": 19,
       "fit": 12.5,
       "docs": 10
@@ -1122,8 +1122,8 @@
      "url": "https://github.com/sansan0/TrendRadar",
      "blurb": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅",
      "lang": "TypeScript",
-     "stars": 64061,
-     "delta_7d": null,
+     "stars": 64073,
+     "delta_7d": 139,
      "license": "GPL-3.0",
      "pushed_at": "2026-11-29T13:23:53Z",
      "topics": [
@@ -1151,9 +1151,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 79,
+     "score": 66,
      "score_parts": {
-      "momentum": null,
+      "momentum": 19,
       "activity": 25,
       "fit": 12.5,
       "docs": 10
@@ -1166,10 +1166,10 @@
      "url": "https://github.com/PrefectHQ/fastmcp",
      "blurb": "🚀 The fast, Pythonic way to build MCP servers and clients.",
      "lang": "Python",
-     "stars": 28870,
-     "delta_7d": null,
+     "stars": 28872,
+     "delta_7d": 77,
      "license": "Apache-2.0",
-     "pushed_at": "2026-12-03T21:19:22Z",
+     "pushed_at": "2026-12-04T10:43:05Z",
      "topics": [
       "agents",
       "fastmcp",
@@ -1184,9 +1184,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 72,
+     "score": 54,
      "score_parts": {
-      "momentum": null,
+      "momentum": 10,
       "activity": 23,
       "fit": 12.5,
       "docs": 8
@@ -1199,8 +1199,8 @@
      "url": "https://github.com/Portkey-AI/gateway",
      "blurb": "A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API.",
      "lang": "TypeScript",
-     "stars": 13478,
-     "delta_7d": null,
+     "stars": 13482,
+     "delta_7d": 19,
      "license": "MIT",
      "pushed_at": "2026-11-20T03:19:48Z",
      "topics": [
@@ -1223,9 +1223,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 71,
+     "score": 46,
      "score_parts": {
-      "momentum": null,
+      "momentum": 3,
       "activity": 20,
       "fit": 12.5,
       "docs": 10
@@ -1238,8 +1238,8 @@
      "url": "https://github.com/tadata-org/fastapi_mcp",
      "blurb": "Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!",
      "lang": "Python",
-     "stars": 12035,
-     "delta_7d": null,
+     "stars": 12034,
+     "delta_7d": 4,
      "license": "MIT",
      "pushed_at": "2025-11-24T14:51:54Z",
      "topics": [
@@ -1260,9 +1260,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 57,
+     "score": 36,
      "score_parts": {
-      "momentum": null,
+      "momentum": 1,
       "activity": 12,
       "fit": 12.5,
       "docs": 10
@@ -1275,8 +1275,8 @@
      "url": "https://github.com/mcp-use/mcp-use",
      "blurb": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
      "lang": "TypeScript",
-     "stars": 11050,
-     "delta_7d": null,
+     "stars": 11051,
+     "delta_7d": 35,
      "license": "MIT",
      "pushed_at": "2026-12-03T20:17:08Z",
      "topics": [
@@ -1304,9 +1304,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 79,
+     "score": 52,
      "score_parts": {
-      "momentum": null,
+      "momentum": 5,
       "activity": 25,
       "fit": 12.5,
       "docs": 10
@@ -1319,10 +1319,10 @@
      "url": "https://github.com/awslabs/mcp",
      "blurb": "Open source MCP Servers for AWS",
      "lang": "Python",
-     "stars": 9991,
-     "delta_7d": null,
+     "stars": 9993,
+     "delta_7d": 30,
      "license": "Apache-2.0",
-     "pushed_at": "2026-12-03T11:06:09Z",
+     "pushed_at": "2026-12-04T00:16:55Z",
      "topics": [
       "aws",
       "mcp",
@@ -1337,9 +1337,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 72,
+     "score": 48,
      "score_parts": {
-      "momentum": null,
+      "momentum": 4,
       "activity": 23,
       "fit": 12.5,
       "docs": 8
@@ -1352,8 +1352,8 @@
      "url": "https://github.com/yzfly/Awesome-MCP-ZH",
      "blurb": "MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients",
      "lang": null,
-     "stars": 7884,
-     "delta_7d": null,
+     "stars": 7889,
+     "delta_7d": 11,
      "license": "MIT",
      "pushed_at": "2026-11-14T04:16:03Z",
      "topics": [
@@ -1373,9 +1373,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 68,
+     "score": 42,
      "score_parts": {
-      "momentum": null,
+      "momentum": 1,
       "activity": 20,
       "fit": 12.5,
       "docs": 8
@@ -1388,8 +1388,8 @@
      "url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
      "blurb": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
      "lang": "Python",
-     "stars": 7609,
-     "delta_7d": null,
+     "stars": 7612,
+     "delta_7d": 115,
      "license": "CC-BY-SA-4.0",
      "pushed_at": "2026-12-02T14:26:33Z",
      "topics": [
@@ -1417,9 +1417,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 76,
+     "score": 60,
      "score_parts": {
-      "momentum": null,
+      "momentum": 15,
       "activity": 23,
       "fit": 12.5,
       "docs": 10
@@ -1432,8 +1432,8 @@
      "url": "https://github.com/modelcontextprotocol/registry",
      "blurb": "A community driven registry service for Model Context Protocol (MCP) servers.",
      "lang": "Go",
-     "stars": 7531,
-     "delta_7d": null,
+     "stars": 7533,
+     "delta_7d": 27,
      "license": "NOASSERTION",
      "pushed_at": "2026-12-03T03:45:17Z",
      "topics": [
@@ -1443,9 +1443,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 74,
+     "score": 48,
      "score_parts": {
-      "momentum": null,
+      "momentum": 4,
       "activity": 25,
       "fit": 12.5,
       "docs": 7
@@ -1458,10 +1458,10 @@
      "url": "https://github.com/archestra-ai/archestra",
      "blurb": "Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator",
      "lang": "TypeScript",
-     "stars": 4469,
-     "delta_7d": null,
+     "stars": 4471,
+     "delta_7d": 5,
      "license": "NOASSERTION",
-     "pushed_at": "2026-12-03T21:25:25Z",
+     "pushed_at": "2026-12-04T10:39:52Z",
      "topics": [
       "a2a",
       "a2a-mcp",
@@ -1487,9 +1487,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 74,
+     "score": 46,
      "score_parts": {
-      "momentum": null,
+      "momentum": 1,
       "activity": 25,
       "fit": 12.5,
       "docs": 7
@@ -1511,10 +1511,10 @@
      "url": "https://github.com/NousResearch/hermes-agent",
      "blurb": "The agent that grows with you",
      "lang": "Python",
-     "stars": 268062,
-     "delta_7d": null,
+     "stars": 268210,
+     "delta_7d": 1442,
      "license": "MIT",
-     "pushed_at": "2026-12-03T21:26:13Z",
+     "pushed_at": "2026-12-04T10:58:39Z",
      "topics": [
       "ai",
       "ai-agent",
@@ -1533,9 +1533,9 @@
      "fit": 10.0,
      "fit_curated": true,
      "fit_note": "Chính runtime Hermes ta đang chạy; theo dõi release và tương thích gateway.",
-     "score": 90,
+     "score": 94,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 21,
       "fit": 25.0,
       "docs": 8
@@ -1549,16 +1549,16 @@
      "blurb": "Free, MIT-licensed agent skills, scripts & automations from AitherOS — recovery routines, deploy helpers, secret-safety. Self-healing infra glue for agents.",
      "lang": "Python",
      "stars": 1,
-     "delta_7d": null,
+     "delta_7d": 0,
      "license": "MIT",
      "pushed_at": "2026-11-30T17:40:49Z",
      "topics": [],
      "fit": 8.0,
      "fit_curated": true,
      "fit_note": "Skill pack portable; vài skill git-hygiene/local-inference dùng ngay.",
-     "score": 82,
+     "score": 49,
      "score_parts": {
-      "momentum": null,
+      "momentum": 0,
       "activity": 19,
       "fit": 20.0,
       "docs": 10
@@ -1572,16 +1572,16 @@
      "blurb": "Auto-generated agent skills from trending AI agents repos, by Reason Machines",
      "lang": null,
      "stars": 2,
-     "delta_7d": null,
+     "delta_7d": 0,
      "license": "NOASSERTION",
      "pushed_at": "2026-10-09T10:53:31Z",
      "topics": [],
      "fit": 8.0,
      "fit_curated": true,
      "fit_note": "Bot quét GitHub mỗi 30 phút tạo SKILL.md; có thể feed thẳng radar.",
-     "score": 67,
+     "score": 40,
      "score_parts": {
-      "momentum": null,
+      "momentum": 0,
       "activity": 13,
       "fit": 20.0,
       "docs": 7
@@ -1595,9 +1595,9 @@
      "blurb": "MCP servers ranked by measured uptime and real installs — not stars. Daily change log, weekly ecosystem reports, open data.",
      "lang": null,
      "stars": 0,
-     "delta_7d": null,
+     "delta_7d": 0,
      "license": "CC-BY-4.0",
-     "pushed_at": "2026-12-03T06:30:03Z",
+     "pushed_at": "2026-12-04T06:30:03Z",
      "topics": [
       "ai-agents",
       "claude",
@@ -1613,9 +1613,9 @@
      "fit": 7.5,
      "fit_curated": true,
      "fit_note": "Xếp hạng MCP server theo uptime + installs thật; nguồn discovery tốt.",
-     "score": 80,
+     "score": 48,
      "score_parts": {
-      "momentum": null,
+      "momentum": 0,
       "activity": 19,
       "fit": 18.8,
       "docs": 10
@@ -1628,8 +1628,8 @@
      "url": "https://github.com/0xNyk/awesome-hermes-agent",
      "blurb": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.",
      "lang": null,
-     "stars": 6111,
-     "delta_7d": null,
+     "stars": 6115,
+     "delta_7d": 28,
      "license": "CC-BY-4.0",
      "pushed_at": "2026-12-03T03:31:24Z",
      "topics": [
@@ -1647,9 +1647,9 @@
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 72,
+     "score": 48,
      "score_parts": {
-      "momentum": null,
+      "momentum": 4,
       "activity": 21,
       "fit": 12.5,
       "docs": 10
@@ -1662,17 +1662,17 @@
      "url": "https://github.com/openai/skills",
      "blurb": "Skills Catalog for Codex",
      "lang": "Python",
-     "stars": 29313,
-     "delta_7d": null,
+     "stars": 29319,
+     "delta_7d": 126,
      "license": null,
      "pushed_at": "2026-10-28T17:31:41Z",
      "topics": [],
      "fit": 5.0,
      "fit_curated": false,
      "fit_note": "Not curated yet — no direct integration assessed.",
-     "score": 57,
+     "score": 52,
      "score_parts": {
-      "momentum": null,
+      "momentum": 17,
       "activity": 17,
       "fit": 12.5,
       "docs": 5
@@ -1685,8 +1685,8 @@
      "url": "https://github.com/anthropics/skills",
      "blurb": "Public repository for Agent Skills",
      "lang": "Python",
-     "stars": 204010,
-     "delta_7d": null,
+     "stars": 204215,
+     "delta_7d": 2440,
      "license": null,
      "pushed_at": "2026-12-03T05:36:07Z",
      "topics": [
@@ -1695,9 +1695,9 @@
      "fit": 9.0,
      "fit_curated": true,
      "fit_note": "Chuẩn Agent Skills; cài tap vào Hermes, lọc skill cụ thể trước khi cài.",
-     "score": 81,
+     "score": 88,
      "score_parts": {
-      "momentum": null,
+      "momentum": 40,
       "activity": 21,
       "fit": 22.5,
       "docs": 5
